@@ -1,0 +1,23 @@
+# Environment variables and API keys
+.env
+.env.*
+!.env.example
+
+# Credential files
+credentials.json
+secrets.json
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Editor settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Demo videos
+*.mp4
